@@ -4,7 +4,7 @@ I'm Adhil from India 🇮🇳
 🔐 Cybersecurity Learner | Web App Security Enthusiast  
 
 💻 What I Do:
-- 🧪 Practice testing in OWASP Juice Shop & DVWA  
+- 🧪 Practice testing in authorized lab environment  
 - 🔎 Perform XSS & SQL Injection testing  
 - 🌐 Analyze network traffic  
 
