@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**Adhil-pk/Adhil-pk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Adhil from India 🇮🇳  
+🔐 Cybersecurity Learner | Web App Security Enthusiast  
 
-Here are some ideas to get you started:
+💻 What I Do:
+- 🧪 Practice testing in OWASP Juice Shop & DVWA  
+- 🔎 Perform XSS & SQL Injection testing  
+- 🌐 Analyze network traffic  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tools I Use:
+- 🐧 Kali Linux  
+- 📡 Nmap  
+- 🧰 Burp Suite  
+- 🦈 Wireshark  
+- 🗂 Git & GitHub  
+
+🚀 Currently learning and improving every day!
